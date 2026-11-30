@@ -1,0 +1,4 @@
+* text=auto
+database/*.csv -text
+*.png binary
+*.mp4 binary
