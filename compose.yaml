@@ -1,0 +1,29 @@
+services:
+  db:
+    image: postgres:17
+    environment:
+      POSTGRES_DB: reto_bi
+      POSTGRES_USER: libris
+      POSTGRES_PASSWORD: ${PGPASSWORD:?Defina PGPASSWORD en el entorno}
+    volumes:
+      - datos_bi:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U libris -d reto_bi"]
+      interval: 5s
+      timeout: 5s
+      retries: 15
+  web:
+    build: .
+    ports:
+      - "127.0.0.1:8050:8050"
+    environment:
+      PGHOST: db
+      PGPORT: 5432
+      PGDATABASE: reto_bi
+      PGUSER: libris
+      PGPASSWORD: ${PGPASSWORD:?Defina PGPASSWORD en el entorno}
+    depends_on:
+      db:
+        condition: service_healthy
+volumes:
+  datos_bi:

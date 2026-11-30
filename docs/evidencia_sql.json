@@ -1,0 +1,338 @@
+{
+  "fecha": "2026-11-30T18:31:32.107809+00:00",
+  "postgresql": "PostgreSQL 17.6 on x86_64-windows, compiled by msvc-19.44.35213, 64-bit",
+  "casos": [
+    {
+      "condicion": {
+        "scenario": "base"
+      },
+      "esperado": {
+        "entities": 6.0,
+        "selected": 4.0,
+        "compliance": 66.66666666666667,
+        "books": 174.0,
+        "mean_usd": 45.22674248275862,
+        "high_pct": 36.7816091954023
+      },
+      "observado": {
+        "books": 174,
+        "compliance": 66.66666666666667,
+        "delta": 0,
+        "entities": 6,
+        "high_pct": 36.7816091954023,
+        "mean_usd": 45.22674248275862,
+        "original": 4,
+        "selected": 4
+      },
+      "resultado": "CORRECTO"
+    },
+    {
+      "condicion": {
+        "scenario": "cambio_precio"
+      },
+      "esperado": {
+        "entities": 6.0,
+        "selected": 3.0,
+        "compliance": 50.0,
+        "books": 174.0,
+        "mean_usd": 47.13273051724138,
+        "high_pct": 36.7816091954023
+      },
+      "observado": {
+        "books": 174,
+        "compliance": 50.0,
+        "delta": 0,
+        "entities": 6,
+        "high_pct": 36.7816091954023,
+        "mean_usd": 47.13273051724138,
+        "original": 3,
+        "selected": 3
+      },
+      "resultado": "CORRECTO"
+    },
+    {
+      "condicion": {
+        "scenario": "duplicado"
+      },
+      "esperado": {
+        "entities": 6.0,
+        "selected": 4.0,
+        "compliance": 66.66666666666667,
+        "books": 174.0,
+        "mean_usd": 45.22674248275862,
+        "high_pct": 36.7816091954023
+      },
+      "observado": {
+        "books": 174,
+        "compliance": 66.66666666666667,
+        "delta": 0,
+        "entities": 6,
+        "high_pct": 36.7816091954023,
+        "mean_usd": 45.22674248275862,
+        "original": 4,
+        "selected": 4
+      },
+      "resultado": "CORRECTO"
+    },
+    {
+      "condicion": {
+        "scenario": "base",
+        "minimum": 40
+      },
+      "esperado": {
+        "entities": 6.0,
+        "selected": 1.0,
+        "compliance": 16.666666666666668,
+        "books": 174.0,
+        "mean_usd": 45.22674248275862,
+        "high_pct": 36.7816091954023
+      },
+      "observado": {
+        "books": 174,
+        "compliance": 16.666666666666668,
+        "delta": -3,
+        "entities": 6,
+        "high_pct": 36.7816091954023,
+        "mean_usd": 45.22674248275862,
+        "original": 4,
+        "selected": 1
+      },
+      "resultado": "CORRECTO"
+    },
+    {
+      "condicion": {
+        "scenario": "base",
+        "maximum": 45
+      },
+      "esperado": {
+        "entities": 6.0,
+        "selected": 3.0,
+        "compliance": 50.0,
+        "books": 174.0,
+        "mean_usd": 45.22674248275862,
+        "high_pct": 36.7816091954023
+      },
+      "observado": {
+        "books": 174,
+        "compliance": 50.0,
+        "delta": -1,
+        "entities": 6,
+        "high_pct": 36.7816091954023,
+        "mean_usd": 45.22674248275862,
+        "original": 4,
+        "selected": 3
+      },
+      "resultado": "CORRECTO"
+    },
+    {
+      "condicion": {
+        "scenario": "cambio_precio",
+        "maximum": 55
+      },
+      "esperado": {
+        "entities": 6.0,
+        "selected": 4.0,
+        "compliance": 66.66666666666667,
+        "books": 174.0,
+        "mean_usd": 47.13273051724138,
+        "high_pct": 36.7816091954023
+      },
+      "observado": {
+        "books": 174,
+        "compliance": 66.66666666666667,
+        "delta": 1,
+        "entities": 6,
+        "high_pct": 36.7816091954023,
+        "mean_usd": 47.13273051724138,
+        "original": 3,
+        "selected": 4
+      },
+      "resultado": "CORRECTO"
+    },
+    {
+      "condicion": {
+        "scenario": "base",
+        "category": "MYSTERY"
+      },
+      "esperado": {
+        "entities": 1.0,
+        "selected": 1.0,
+        "compliance": 100.0,
+        "books": 32.0,
+        "mean_usd": 41.71373909375,
+        "high_pct": 37.5
+      },
+      "observado": {
+        "books": 32,
+        "compliance": 100.0,
+        "delta": 0,
+        "entities": 1,
+        "high_pct": 37.5,
+        "mean_usd": 41.71373909375,
+        "original": 1,
+        "selected": 1
+      },
+      "resultado": "CORRECTO"
+    },
+    {
+      "condicion": {
+        "scenario": "base",
+        "status": "yes"
+      },
+      "esperado": {
+        "entities": 4.0,
+        "selected": 4.0,
+        "compliance": 100.0,
+        "books": 144.0,
+        "mean_usd": 44.30992001388889,
+        "high_pct": 39.583333333333336
+      },
+      "observado": {
+        "books": 144,
+        "compliance": 100.0,
+        "delta": 0,
+        "entities": 4,
+        "high_pct": 39.583333333333336,
+        "mean_usd": 44.30992001388889,
+        "original": 4,
+        "selected": 4
+      },
+      "resultado": "CORRECTO"
+    },
+    {
+      "condicion": {
+        "scenario": "base",
+        "status": "no"
+      },
+      "esperado": {
+        "entities": 2.0,
+        "selected": 0.0,
+        "compliance": 0.0,
+        "books": 30.0,
+        "mean_usd": 49.62749033333333,
+        "high_pct": 23.333333333333332
+      },
+      "observado": {
+        "books": 30,
+        "compliance": 0.0,
+        "delta": 0,
+        "entities": 2,
+        "high_pct": 23.333333333333332,
+        "mean_usd": 49.62749033333333,
+        "original": 0,
+        "selected": 0
+      },
+      "resultado": "CORRECTO"
+    },
+    {
+      "condicion": {
+        "scenario": "base",
+        "books": 30
+      },
+      "esperado": {
+        "entities": 2.0,
+        "selected": 2.0,
+        "compliance": 100.0,
+        "books": 107.0,
+        "mean_usd": 44.343820028037385,
+        "high_pct": 38.3177570093458
+      },
+      "observado": {
+        "books": 107,
+        "compliance": 100.0,
+        "delta": 0,
+        "entities": 2,
+        "high_pct": 38.3177570093458,
+        "mean_usd": 44.343820028037385,
+        "original": 2,
+        "selected": 2
+      },
+      "resultado": "CORRECTO"
+    },
+    {
+      "condicion": {
+        "scenario": "base",
+        "books": 999
+      },
+      "esperado": {
+        "entities": 0.0,
+        "selected": 0.0,
+        "compliance": null,
+        "books": 0.0,
+        "mean_usd": null,
+        "high_pct": null
+      },
+      "observado": {
+        "books": 0,
+        "compliance": null,
+        "delta": 0,
+        "entities": 0,
+        "high_pct": null,
+        "mean_usd": null,
+        "original": 0,
+        "selected": 0
+      },
+      "resultado": "CORRECTO"
+    },
+    {
+      "condicion": {
+        "scenario": "base",
+        "category": "TRAVEL",
+        "maximum": 0,
+        "minimum": 100
+      },
+      "esperado": {
+        "entities": 1.0,
+        "selected": 0.0,
+        "compliance": 0.0,
+        "books": 11.0,
+        "mean_usd": 52.33380672727273,
+        "high_pct": 27.272727272727273
+      },
+      "observado": {
+        "books": 11,
+        "compliance": 0.0,
+        "delta": 0,
+        "entities": 1,
+        "high_pct": 27.272727272727273,
+        "mean_usd": 52.33380672727273,
+        "original": 0,
+        "selected": 0
+      },
+      "resultado": "CORRECTO"
+    },
+    {
+      "condicion": {
+        "scenario": "base",
+        "category": "CLASSICS",
+        "status": "yes"
+      },
+      "esperado": {
+        "entities": 0.0,
+        "selected": 0.0,
+        "compliance": null,
+        "books": 0.0,
+        "mean_usd": null,
+        "high_pct": null
+      },
+      "observado": {
+        "books": 0,
+        "compliance": null,
+        "delta": 0,
+        "entities": 0,
+        "high_pct": null,
+        "mean_usd": null,
+        "original": 0,
+        "selected": 0
+      },
+      "resultado": "CORRECTO"
+    }
+  ],
+  "controles": [
+    "18 filas coinciden con el extracto ETL",
+    "Base y duplicado idénticos",
+    "Simulaciones no alteran datos",
+    "5 parámetros inválidos rechazados"
+  ],
+  "resultado": "TODAS LAS VERIFICACIONES CORRECTAS"
+}

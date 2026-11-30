@@ -1,0 +1,54 @@
+[
+  {
+    "prueba": "Base: seis tarjetas y cuatro categorías seleccionadas",
+    "resultado": "CORRECTO"
+  },
+  {
+    "prueba": "Cambio de precio: tres seleccionadas, Mystery sale y cambian tres prioridades",
+    "resultado": "CORRECTO"
+  },
+  {
+    "prueba": "Duplicado: cuatro seleccionadas; seis de seis categorías conservadas",
+    "resultado": "CORRECTO"
+  },
+  {
+    "prueba": "Simulador 50 USD / 40%: una seleccionada y cambio neto -3",
+    "resultado": "CORRECTO"
+  },
+  {
+    "prueba": "Simulador 45 USD / 35%: tres seleccionadas; precio independiente de proporción",
+    "resultado": "CORRECTO"
+  },
+  {
+    "prueba": "Drill-down por barra y explicación individual de ambos umbrales",
+    "resultado": "CORRECTO"
+  },
+  {
+    "prueba": "Dice: categoría seleccionada y mínimo 30 libros; dos resultados",
+    "resultado": "CORRECTO"
+  },
+  {
+    "prueba": "Exportación CSV de la población visible",
+    "resultado": "CORRECTO"
+  },
+  {
+    "prueba": "Sin resultados: cero entidades y medias ausentes, sin valores NaN",
+    "resultado": "CORRECTO"
+  },
+  {
+    "prueba": "Error de conexión controlado: oculta información anterior y permite reintentar",
+    "resultado": "CORRECTO"
+  },
+  {
+    "prueba": "Recuperación mediante Actualizar datos",
+    "resultado": "CORRECTO"
+  },
+  {
+    "prueba": "Responsive a 390 px: sin desbordamiento horizontal del documento",
+    "resultado": "CORRECTO"
+  },
+  {
+    "prueba": "Consola JavaScript sin excepciones",
+    "resultado": "CORRECTO"
+  }
+]

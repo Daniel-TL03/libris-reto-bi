@@ -1,0 +1,15 @@
+{
+  "origen": "Reto ETL: dos fuentes, una decisión",
+  "captura": "2026-11-20",
+  "tasa_fecha": "2026-11-19",
+  "fuentes": [
+    "https://books.toscrape.com/",
+    "https://api.frankfurter.dev/v1/latest?base=GBP&symbols=USD"
+  ],
+  "archivos": {
+    "consulta_escenarios.csv": "c5a9b3a212aab67ad3492562014ab0f7db9b3fe3b7e6f22693eeffadb78f6285",
+    "auditoria.csv": "7094e132b8f0a4e8c4a62294d4bd46136113f847178ea14bc9547560acd2d928",
+    "comparacion_sql.csv": "ba43538ce7de3c49faebd4d120a9e22e1fe76c19267509cd2adc778417a1ca05"
+  },
+  "nota": "Datos de práctica. No se realizó una nueva extracción. CSV preservados del ETL anterior."
+}
